@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/TaskManagement.iml" filepath="$PROJECT_DIR$/.idea/TaskManagement.iml" />
+      <module fileurl="file://$PROJECT_DIR$/notfication-service/notfication-service.iml" filepath="$PROJECT_DIR$/notfication-service/notfication-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/schedular-service/schedular-service.iml" filepath="$PROJECT_DIR$/schedular-service/schedular-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/trt-service/trt-service.iml" filepath="$PROJECT_DIR$/trt-service/trt-service.iml" />
+    </modules>
+  </component>
+</project>

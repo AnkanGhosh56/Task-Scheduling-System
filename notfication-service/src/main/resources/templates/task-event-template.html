@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Update Notification</title>
+</head>
+<body style="font-family: Arial, sans-serif; line-height: 1.6;">
+
+<h2>📢 Task Update - {{summary}}</h2>
+
+<p>Dear Team Member,</p>
+
+<p>The following task event has been triggered:</p>
+
+<table border="1" cellpadding="6" cellspacing="0">
+    <tr><td><strong>Event Type:</strong></td><td>{{eventType}}</td></tr>
+    <tr><td><strong>User ID:</strong></td><td>{{usId}}</td></tr>
+    <tr><td><strong>Task ID:</strong></td><td>{{taskId}}</td></tr>
+    <tr><td><strong>Summary:</strong></td><td>{{summary}}</td></tr>
+    <tr><td><strong>Timestamp:</strong></td><td>{{timestamp}}</td></tr>
+</table>
+
+<p><strong>Payload Details:</strong></p>
+<pre>{{payload}}</pre>
+
+<p>✅ Keep the project progress updated in your Agile Sheet!</p>
+<p>— Notification System</p>
+
+</body>
+</html>

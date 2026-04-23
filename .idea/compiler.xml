@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="schedular-service" />
+        <module name="trt-service" />
+        <module name="notfication-service" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="notfication-service" target="19" />
+      <module name="schedular-service" target="19" />
+      <module name="trt-service" target="19" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="notfication-service" options="-parameters" />
+      <module name="schedular-service" options="-parameters" />
+      <module name="trt-service" options="-parameters" />
+    </option>
+  </component>
+</project>
